@@ -4,7 +4,7 @@ Outputs
   data/objects.json    every sampled object, columnar (one list per field)
   data/claw_pool.json  public-domain objects with an image that are NOT on view
                        (the claw machine's prize pool; a few thousand items)
-  data/stats.json      on-view vs storage shares by gender, region, era,
+  data/stats_sample.json  API-sample on-view vs storage shares by gender, region, era,
                        department, with weighted estimates and 95% CIs
 
 Definitions
@@ -53,7 +53,8 @@ DEPT_FALLBACK = {
     "European Paintings": "Europe",
     "European Sculpture and Decorative Arts": "Europe",
     "American Decorative Arts": "North America",
-    "Asian Art": "East Asia",  # most of the department; South Asia caught by rules above
+    "Asian Art": "East Asia",
+    "The American Wing": "North America",  # most of the department; South Asia caught by rules above
 }
 REGION_ORDER = ["Europe", "North America", "East Asia", "South & Southeast Asia",
                 "West Asia & North Africa", "Sub-Saharan Africa", "Latin America & Caribbean",
@@ -233,9 +234,14 @@ def main():
 
     # ---- claw_pool.json ----
     pool = [o for o in objs if o["pd"] and o["img"] and not o["onView"] and o["title"]]
+    pool_size_full = len(pool)
+    import random
+    random.Random(7).shuffle(pool)
+    pool = sorted(pool[:4000], key=lambda o: o["id"])  # keep the site download small
     keep = ["id", "title", "artist", "date", "culture", "dept", "medium", "img", "url", "accessionYear", "region", "gender"]
     (OUT / "claw_pool.json").write_text(json.dumps(
-        [{k: o[k] for k in keep} for o in pool], ensure_ascii=False, separators=(",", ":")))
+        {"fetched": plan["fetched_at"], "items": [{k: o[k] for k in keep} for o in pool]},
+        ensure_ascii=False, separators=(",", ":")))
 
     # ---- stats.json ----
     overall = stratified_share([(o["dept"], o["onView"]) for o in objs])
@@ -249,6 +255,7 @@ def main():
             "per_dept_cap": plan["per_dept"],
             "seed": plan["seed"],
             "claw_pool_size": len(pool),
+            "claw_eligible_in_sample": pool_size_full,
             "pd_with_image_share": round(sum(1 for o in objs if o["pd"] and o["img"]) / len(objs), 4),
         },
         "overall": overall,
@@ -264,7 +271,7 @@ def main():
             "region is a coarse keyword mapping of nationality/culture/country with a department fallback",
         ],
     }
-    (OUT / "stats.json").write_text(json.dumps(stats, indent=1, ensure_ascii=False))
+    (OUT / "stats_sample.json").write_text(json.dumps(stats, indent=1, ensure_ascii=False))
 
     print(f"objects: {len(objs):,}  missing: {missing}  claw pool: {len(pool):,}")
     print(f"overall on view: {overall['share_on_view']:.2%}  CI {overall['ci95']}")

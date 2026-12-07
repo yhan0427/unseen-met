@@ -8,16 +8,18 @@ Method
 ------
 1. Download the list of all object IDs for every curatorial department
    (GET /objects?departmentIds=D). This is the sampling frame.
-2. Draw a simple random sample of up to --per-dept IDs from each department
-   (fixed seed, so the sample is reproducible). Small departments are taken
-   whole. Equal allocation over-samples small departments; build_data.py
+2. Shuffle each department's IDs with a fixed seed and keep the first
+   --per-dept (small departments are taken whole). Objects are fetched
+   round-robin across departments in that random order, so if the run is
+   stopped early, whatever is cached is still a simple random sample within
+   every department (build_data.py uses only what is cached). Equal allocation over-samples small departments; build_data.py
    re-weights by N_dept / n_dept so collection-wide numbers stay unbiased.
 3. GET /objects/{id} for every sampled ID and cache the raw JSON in
    data/raw/{id}.json. Re-running skips anything already cached.
 
 Politeness: the Met asks for <= 80 requests/second. In practice the API's
-firewall returns 403 well below that, so we default to ~4 req/s
-with 3 worker threads, back off on 403/429/5xx, and retry up to 5 times.
+firewall returns 403 well below that, so we default to ~2 req/s
+with 2 worker threads, back off on 403/429/5xx, and retry up to 5 times.
 Only the Python standard library is used.
 """
 from __future__ import annotations
@@ -103,8 +105,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-dept", type=int, default=1100)
     ap.add_argument("--seed", type=int, default=20261210)
-    ap.add_argument("--workers", type=int, default=3)
-    ap.add_argument("--rate", type=float, default=4.0, help="requests per second")
+    ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--rate", type=float, default=2.0, help="requests per second")
     args = ap.parse_args()
     global LIMIT
     LIMIT = RateLimiter(args.rate)
@@ -116,8 +118,8 @@ def main():
     plan = {}
     for did, info in sorted(frame.items()):
         ids = sorted(set(info["ids"]))
-        k = min(args.per_dept, len(ids))
-        plan[did] = sorted(rng.sample(ids, k))
+        rng.shuffle(ids)                       # random order, fixed by the seed
+        plan[did] = ids[: args.per_dept]       # any prefix is a simple random sample
     sample_meta = {
         "seed": args.seed,
         "per_dept": args.per_dept,
@@ -130,7 +132,13 @@ def main():
     (ROOT / "data" / "sample_plan.json").write_text(json.dumps(sample_meta))
 
     RAW.mkdir(parents=True, exist_ok=True)
-    todo = [oid for ids in plan.values() for oid in ids if not (RAW / f"{oid}.json").exists()]
+    # Round-robin across departments, in each department's random order, so a
+    # run stopped early still leaves a balanced stratified sample on disk.
+    todo = []
+    for i in range(max(len(v) for v in plan.values())):
+        for ids in plan.values():
+            if i < len(ids) and not (RAW / f"{ids[i]}.json").exists():
+                todo.append(ids[i])
     total = sum(len(v) for v in plan.values())
     print(f"\nSample: {total:,} objects; {len(todo):,} still to fetch.", flush=True)
 
@@ -142,7 +150,7 @@ def main():
     done = 0
     t0 = time.time()
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futs = [ex.submit(fetch, oid) for oid in todo]
+        futs = [ex.submit(fetch, oid) for oid in todo]  # executor runs them in order
         for fut in as_completed(futs):
             try:
                 fut.result()
