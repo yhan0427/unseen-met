@@ -12,10 +12,11 @@ Definitions
   weights   stratified design: each object in department d carries
             w = N_d / n_d (department size / number sampled), so totals and
             shares describe the whole online collection, not the sample.
-  CIs       stratified variance for the share on view within each group:
-            Var(p) = sum_d (W_d^2) * p_d (1 - p_d) / n_d  * fpc_d, where W_d is
-            department d's share of the group's (weighted) size. A Wilson
-            interval with Kish effective n is used when a group is tiny.
+  CIs       the wider of two 95% intervals for the share on view in a group:
+            (a) stratified normal: Var(p) = sum_d W_d^2 p~_d (1 - p~_d) / (n_d - 1) * fpc_d,
+                with W_d = department d's share of the group's weighted size and
+                p~_d = (k_d + 0.5) / (n_d + 1) so all-0 / all-1 strata still add variance;
+            (b) Wilson on the Kish effective sample size.
 """
 from __future__ import annotations
 
@@ -130,24 +131,26 @@ def stratified_share(rows):
     if est_total == 0:
         return None
     p = est_on / est_total
+    # Stratified variance. A stratum with 0 or all objects on view would add
+    # zero variance (and make the CI falsely narrow), so each stratum's p is
+    # smoothed with +0.5/+1 (Jeffreys-style) before computing its variance.
     var = 0.0
     for d, n, k, size in parts:
         W = size / est_total
-        pd = k / n
+        pd = (k + 0.5) / (n + 1)
         fpc = 1 - PLAN[d]["n"] / PLAN[d]["N"]
         var += W * W * pd * (1 - pd) / max(n - 1, 1) * fpc
     se = math.sqrt(var)
-    # Kish effective n for a Wilson fallback (handles p near 0 or 1)
+    # Wilson interval on the Kish effective sample size. We report the wider
+    # of the two intervals, so small or sparse groups never look too precise.
     ws = [PLAN[d]["N"] / PLAN[d]["n"] for d, _ in rows]
     n_eff = sum(ws) ** 2 / sum(w * w for w in ws)
     z = 1.96
-    if se == 0 or n_eff < 30:
-        denom = 1 + z * z / n_eff
-        centre = (p + z * z / (2 * n_eff)) / denom
-        half = z * math.sqrt(p * (1 - p) / n_eff + z * z / (4 * n_eff ** 2)) / denom
-        lo, hi = centre - half, centre + half
-    else:
-        lo, hi = p - z * se, p + z * se
+    denom = 1 + z * z / n_eff
+    centre = (p + z * z / (2 * n_eff)) / denom
+    half = z * math.sqrt(p * (1 - p) / n_eff + z * z / (4 * n_eff ** 2)) / denom
+    lo = min(centre - half, p - z * se)
+    hi = max(centre + half, p + z * se)
     return {
         "n_sample": len(rows),
         "n_on_view_sample": sum(int(v) for _, v in rows),
