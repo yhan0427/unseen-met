@@ -47,7 +47,7 @@ Sources (both CC0):
 
    Because this is the whole open-access collection, the shares have no sampling error. The 95% Wilson intervals mostly flag small groups.
 2. **Department-adjusted comparison.** For women artists the script uses indirect standardization: expected on view = Σ over departments of (women's objects in d) × (other named artists' on-view rate in d). Observed ÷ expected ≈ 1 means "same department, same odds".
-3. **Stratified API sample for the claw.** `fetch_met.py` lists every object ID per department (19 departments, 503,587 IDs), shuffles each list with a fixed seed (`20261210`) and fetches up to 1,100 per department, round-robin. Any partial run is therefore still a simple random sample within every department. Raw JSON is cached in `data/raw/`, and re-running resumes. `build_data.py` weights each object by N_dept / n_dept. The sample's on-view share matched the census (≈ 9.3% vs. 9.0%).
+3. **Stratified API sample for the claw.** `fetch_met.py` lists every object ID per department (19 departments, 503,587 IDs), shuffles each list with a fixed seed (`20261210`) and fetches up to 1,100 per department, round-robin. Any partial run is therefore still a simple random sample within every department. Raw JSON is cached in `data/raw/`, and re-running resumes. `build_data.py` weights each object by N_dept / n_dept. The sample's on-view estimate agrees with the census within its 95% CI (see `stats_sample.json`; ≈ 10% ± 2 pts at n ≈ 650 vs. 9.0%).
 4. **Politeness.** The Met allows up to 80 req/s, but its firewall returned HTTP 403 at ~15 req/s. The fetcher defaults to 2 req/s with 2 threads and backs off exponentially on 403/429/5xx. In practice that is ~1 object/s, which is why the charts use the CSV.
 
 ## Limitations
