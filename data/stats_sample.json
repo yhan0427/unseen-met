@@ -1,636 +1,636 @@
 {
  "snapshot_date": "2026-12-07",
  "sample": {
-  "n_objects": 653,
+  "n_objects": 1749,
   "n_missing_from_api": 0,
   "frame_size": 503587,
   "per_dept_cap": 1100,
   "seed": 20261210,
-  "claw_pool_size": 340,
-  "claw_eligible_in_sample": 340,
-  "pd_with_image_share": 0.6478
+  "claw_pool_size": 891,
+  "claw_eligible_in_sample": 891,
+  "pd_with_image_share": 0.6318
  },
  "overall": {
-  "n_sample": 653,
-  "n_on_view_sample": 108,
+  "n_sample": 1749,
+  "n_on_view_sample": 283,
   "est_objects": 503587,
-  "est_on_view": 50960,
-  "share_on_view": 0.1012,
+  "est_on_view": 47488,
+  "share_on_view": 0.0943,
   "ci95": [
-   0.0824,
-   0.12
+   0.0833,
+   0.1053
   ]
  },
  "gender": [
   {
    "group": "Woman artist",
-   "n_sample": 16,
-   "n_on_view_sample": 0,
-   "est_objects": 7919,
-   "est_on_view": 0,
-   "share_on_view": 0.0,
+   "n_sample": 60,
+   "n_on_view_sample": 4,
+   "est_objects": 19859,
+   "est_on_view": 392,
+   "share_on_view": 0.0198,
    "ci95": [
-    0.0,
-    0.2623
+    0.0017,
+    0.1942
    ],
-   "share_of_wall": 0.0,
-   "share_of_storage": 0.0175
+   "share_of_wall": 0.0083,
+   "share_of_storage": 0.0427
   },
   {
    "group": "Named artist (not flagged female)",
-   "n_sample": 267,
-   "n_on_view_sample": 38,
-   "est_objects": 302823,
-   "est_on_view": 8773,
-   "share_on_view": 0.029,
+   "n_sample": 693,
+   "n_on_view_sample": 91,
+   "est_objects": 286623,
+   "est_on_view": 8851,
+   "share_on_view": 0.0309,
    "ci95": [
-    0.0167,
-    0.0413
+    0.0223,
+    0.0395
    ],
-   "share_of_wall": 0.1722,
-   "share_of_storage": 0.6497
+   "share_of_wall": 0.1864,
+   "share_of_storage": 0.609
   },
   {
    "group": "No named artist",
-   "n_sample": 370,
-   "n_on_view_sample": 70,
-   "est_objects": 192846,
-   "est_on_view": 42187,
-   "share_on_view": 0.2188,
+   "n_sample": 996,
+   "n_on_view_sample": 188,
+   "est_objects": 197105,
+   "est_on_view": 38244,
+   "share_on_view": 0.194,
    "ci95": [
-    0.1741,
-    0.2634
+    0.1693,
+    0.2187
    ],
-   "share_of_wall": 0.8278,
-   "share_of_storage": 0.3329
+   "share_of_wall": 0.8054,
+   "share_of_storage": 0.3483
   }
  ],
  "gender_named_only": [
   {
    "group": "Woman artist",
-   "n_sample": 16,
-   "n_on_view_sample": 0,
-   "est_objects": 7919,
-   "est_on_view": 0,
-   "share_on_view": 0.0,
+   "n_sample": 60,
+   "n_on_view_sample": 4,
+   "est_objects": 19859,
+   "est_on_view": 392,
+   "share_on_view": 0.0198,
    "ci95": [
-    0.0,
-    0.2623
+    0.0017,
+    0.1942
    ],
-   "share_of_wall": 0.0,
-   "share_of_storage": 0.0262
+   "share_of_wall": 0.0424,
+   "share_of_storage": 0.0655
   },
   {
    "group": "Named artist (not flagged female)",
-   "n_sample": 267,
-   "n_on_view_sample": 38,
-   "est_objects": 302823,
-   "est_on_view": 8773,
-   "share_on_view": 0.029,
+   "n_sample": 693,
+   "n_on_view_sample": 91,
+   "est_objects": 286623,
+   "est_on_view": 8851,
+   "share_on_view": 0.0309,
    "ci95": [
-    0.0167,
-    0.0413
+    0.0223,
+    0.0395
    ],
-   "share_of_wall": 1.0,
-   "share_of_storage": 0.9738
+   "share_of_wall": 0.9576,
+   "share_of_storage": 0.9345
   }
  ],
  "region": [
   {
    "group": "Europe",
-   "n_sample": 283,
-   "n_on_view_sample": 58,
-   "est_objects": 227622,
-   "est_on_view": 16189,
-   "share_on_view": 0.0711,
+   "n_sample": 774,
+   "n_on_view_sample": 157,
+   "est_objects": 243017,
+   "est_on_view": 16941,
+   "share_on_view": 0.0697,
    "ci95": [
-    0.0417,
-    0.1006
+    0.0532,
+    0.0862
    ],
-   "share_of_wall": 0.3177,
-   "share_of_storage": 0.4671
+   "share_of_wall": 0.3568,
+   "share_of_storage": 0.4957
   },
   {
    "group": "North America",
-   "n_sample": 119,
-   "n_on_view_sample": 6,
-   "est_objects": 133764,
-   "est_on_view": 2889,
-   "share_on_view": 0.0216,
+   "n_sample": 308,
+   "n_on_view_sample": 17,
+   "est_objects": 122986,
+   "est_on_view": 2810,
+   "share_on_view": 0.0228,
    "ci95": [
-    0.0047,
-    0.0385
+    0.0119,
+    0.0338
    ],
-   "share_of_wall": 0.0567,
-   "share_of_storage": 0.2891
+   "share_of_wall": 0.0592,
+   "share_of_storage": 0.2635
   },
   {
    "group": "East Asia",
-   "n_sample": 54,
-   "n_on_view_sample": 2,
-   "est_objects": 40718,
-   "est_on_view": 2134,
-   "share_on_view": 0.0524,
+   "n_sample": 140,
+   "n_on_view_sample": 6,
+   "est_objects": 39049,
+   "est_on_view": 1830,
+   "share_on_view": 0.0469,
    "ci95": [
-    0.0,
-    0.1237
+    0.0062,
+    0.0875
    ],
-   "share_of_wall": 0.0419,
-   "share_of_storage": 0.0852
+   "share_of_wall": 0.0385,
+   "share_of_storage": 0.0816
   },
   {
    "group": "South & Southeast Asia",
-   "n_sample": 20,
-   "n_on_view_sample": 3,
-   "est_objects": 9729,
-   "est_on_view": 2289,
-   "share_on_view": 0.2352,
+   "n_sample": 55,
+   "n_on_view_sample": 7,
+   "est_objects": 10964,
+   "est_on_view": 1598,
+   "share_on_view": 0.1458,
    "ci95": [
-    0.0848,
-    0.5051
+    0.0239,
+    0.2677
    ],
-   "share_of_wall": 0.0449,
-   "share_of_storage": 0.0164
+   "share_of_wall": 0.0337,
+   "share_of_storage": 0.0205
   },
   {
    "group": "West Asia & North Africa",
-   "n_sample": 113,
-   "n_on_view_sample": 33,
-   "est_objects": 53071,
-   "est_on_view": 25359,
-   "share_on_view": 0.4778,
+   "n_sample": 305,
+   "n_on_view_sample": 78,
+   "est_objects": 52393,
+   "est_on_view": 22444,
+   "share_on_view": 0.4284,
    "ci95": [
-    0.3976,
-    0.5581
+    0.378,
+    0.4788
    ],
-   "share_of_wall": 0.4976,
-   "share_of_storage": 0.0612
+   "share_of_wall": 0.4726,
+   "share_of_storage": 0.0657
   },
   {
    "group": "Sub-Saharan Africa",
-   "n_sample": 14,
-   "n_on_view_sample": 3,
-   "est_objects": 4121,
-   "est_on_view": 1050,
-   "share_on_view": 0.2549,
+   "n_sample": 26,
+   "n_on_view_sample": 7,
+   "est_objects": 2856,
+   "est_on_view": 856,
+   "share_on_view": 0.2999,
    "ci95": [
-    0.0947,
-    0.5278
+    0.1542,
+    0.5016
    ],
-   "share_of_wall": 0.0206,
-   "share_of_storage": 0.0068
+   "share_of_wall": 0.018,
+   "share_of_storage": 0.0044
   },
   {
    "group": "Latin America & Caribbean",
-   "n_sample": 20,
-   "n_on_view_sample": 1,
-   "est_objects": 6350,
-   "est_on_view": 350,
-   "share_on_view": 0.0551,
+   "n_sample": 53,
+   "n_on_view_sample": 4,
+   "est_objects": 6825,
+   "est_on_view": 533,
+   "share_on_view": 0.0781,
    "ci95": [
-    0.0097,
-    0.2584
+    0.0048,
+    0.1514
    ],
-   "share_of_wall": 0.0069,
-   "share_of_storage": 0.0133
+   "share_of_wall": 0.0112,
+   "share_of_storage": 0.0138
   },
   {
    "group": "Oceania",
-   "n_sample": 4,
-   "n_on_view_sample": 2,
-   "est_objects": 1400,
-   "est_on_view": 700,
-   "share_on_view": 0.5,
+   "n_sample": 18,
+   "n_on_view_sample": 3,
+   "est_objects": 2170,
+   "est_on_view": 400,
+   "share_on_view": 0.1842,
    "ci95": [
-    0.15,
-    0.85
+    0.0662,
+    0.4182
    ],
-   "share_of_wall": 0.0137,
-   "share_of_storage": 0.0015
+   "share_of_wall": 0.0084,
+   "share_of_storage": 0.0039
   },
   {
    "group": "Unknown",
-   "n_sample": 26,
-   "n_on_view_sample": 0,
-   "est_objects": 26811,
-   "est_on_view": 0,
-   "share_on_view": 0.0,
+   "n_sample": 70,
+   "n_on_view_sample": 4,
+   "est_objects": 23328,
+   "est_on_view": 75,
+   "share_on_view": 0.0032,
    "ci95": [
     0.0,
-    0.3366
+    0.1877
    ],
-   "share_of_wall": 0.0,
-   "share_of_storage": 0.0592
+   "share_of_wall": 0.0016,
+   "share_of_storage": 0.051
   }
  ],
  "era": [
   {
    "group": "Before 1 CE",
-   "n_sample": 97,
-   "n_on_view_sample": 34,
-   "est_objects": 66447,
-   "est_on_view": 28212,
-   "share_on_view": 0.4246,
+   "n_sample": 260,
+   "n_on_view_sample": 88,
+   "est_objects": 65032,
+   "est_on_view": 27330,
+   "share_on_view": 0.4203,
    "ci95": [
-    0.3386,
-    0.5105
+    0.3639,
+    0.4766
    ],
-   "share_of_wall": 0.5536,
-   "share_of_storage": 0.0845
+   "share_of_wall": 0.5755,
+   "share_of_storage": 0.0827
   },
   {
    "group": "1–999",
-   "n_sample": 54,
-   "n_on_view_sample": 6,
-   "est_objects": 19521,
-   "est_on_view": 2855,
-   "share_on_view": 0.1463,
+   "n_sample": 133,
+   "n_on_view_sample": 14,
+   "est_objects": 19843,
+   "est_on_view": 2923,
+   "share_on_view": 0.1473,
    "ci95": [
-    0.0329,
-    0.2596
+    0.0653,
+    0.2294
    ],
-   "share_of_wall": 0.056,
-   "share_of_storage": 0.0368
+   "share_of_wall": 0.0616,
+   "share_of_storage": 0.0371
   },
   {
    "group": "1000–1499",
-   "n_sample": 78,
-   "n_on_view_sample": 17,
-   "est_objects": 20302,
-   "est_on_view": 4729,
-   "share_on_view": 0.2329,
+   "n_sample": 197,
+   "n_on_view_sample": 63,
+   "est_objects": 18951,
+   "est_on_view": 3910,
+   "share_on_view": 0.2063,
    "ci95": [
-    0.0555,
-    0.4103
+    0.1263,
+    0.2863
    ],
-   "share_of_wall": 0.0928,
-   "share_of_storage": 0.0344
+   "share_of_wall": 0.0823,
+   "share_of_storage": 0.033
   },
   {
    "group": "1500s",
-   "n_sample": 49,
-   "n_on_view_sample": 18,
-   "est_objects": 43888,
-   "est_on_view": 4448,
-   "share_on_view": 0.1013,
+   "n_sample": 125,
+   "n_on_view_sample": 32,
+   "est_objects": 41287,
+   "est_on_view": 2772,
+   "share_on_view": 0.0671,
    "ci95": [
-    0.0212,
-    0.3698
+    0.0186,
+    0.2143
    ],
-   "share_of_wall": 0.0873,
-   "share_of_storage": 0.0871
+   "share_of_wall": 0.0584,
+   "share_of_storage": 0.0844
   },
   {
    "group": "1600s",
-   "n_sample": 34,
-   "n_on_view_sample": 7,
-   "est_objects": 44129,
-   "est_on_view": 2977,
-   "share_on_view": 0.0675,
+   "n_sample": 86,
+   "n_on_view_sample": 13,
+   "est_objects": 44136,
+   "est_on_view": 2275,
+   "share_on_view": 0.0516,
    "ci95": [
-    0.0095,
-    0.3523
+    0.0118,
+    0.199
    ],
-   "share_of_wall": 0.0584,
-   "share_of_storage": 0.0909
+   "share_of_wall": 0.0479,
+   "share_of_storage": 0.0918
   },
   {
    "group": "1700s",
-   "n_sample": 72,
-   "n_on_view_sample": 6,
-   "est_objects": 70264,
-   "est_on_view": 1453,
-   "share_on_view": 0.0207,
+   "n_sample": 197,
+   "n_on_view_sample": 18,
+   "est_objects": 68626,
+   "est_on_view": 2623,
+   "share_on_view": 0.0382,
    "ci95": [
-    0.0024,
-    0.1589
+    0.013,
+    0.0634
    ],
-   "share_of_wall": 0.0285,
-   "share_of_storage": 0.152
+   "share_of_wall": 0.0552,
+   "share_of_storage": 0.1447
   },
   {
    "group": "1800s",
-   "n_sample": 135,
-   "n_on_view_sample": 16,
-   "est_objects": 133454,
-   "est_on_view": 5080,
-   "share_on_view": 0.0381,
+   "n_sample": 374,
+   "n_on_view_sample": 40,
+   "est_objects": 133047,
+   "est_on_view": 3820,
+   "share_on_view": 0.0287,
    "ci95": [
-    0.015,
-    0.0611
+    0.0175,
+    0.0399
    ],
-   "share_of_wall": 0.0997,
-   "share_of_storage": 0.2836
+   "share_of_wall": 0.0804,
+   "share_of_storage": 0.2833
   },
   {
    "group": "1900–1949",
-   "n_sample": 79,
-   "n_on_view_sample": 1,
-   "est_objects": 73345,
-   "est_on_view": 547,
-   "share_on_view": 0.0075,
+   "n_sample": 218,
+   "n_on_view_sample": 10,
+   "est_objects": 75417,
+   "est_on_view": 1271,
+   "share_on_view": 0.0169,
    "ci95": [
-    0.0003,
-    0.1508
+    0.003,
+    0.0307
    ],
-   "share_of_wall": 0.0107,
-   "share_of_storage": 0.1608
+   "share_of_wall": 0.0268,
+   "share_of_storage": 0.1626
   },
   {
    "group": "1950–today",
-   "n_sample": 51,
-   "n_on_view_sample": 3,
-   "est_objects": 29771,
-   "est_on_view": 660,
-   "share_on_view": 0.0222,
+   "n_sample": 149,
+   "n_on_view_sample": 4,
+   "est_objects": 35871,
+   "est_on_view": 257,
+   "share_on_view": 0.0072,
    "ci95": [
     0.0,
-    0.0473
+    0.0153
    ],
-   "share_of_wall": 0.013,
-   "share_of_storage": 0.0643
+   "share_of_wall": 0.0054,
+   "share_of_storage": 0.0781
   },
   {
    "group": "Unknown",
-   "n_sample": 4,
-   "n_on_view_sample": 0,
-   "est_objects": 2467,
-   "est_on_view": 0,
-   "share_on_view": 0.0,
+   "n_sample": 10,
+   "n_on_view_sample": 1,
+   "est_objects": 1376,
+   "est_on_view": 306,
+   "share_on_view": 0.2225,
    "ci95": [
-    0.0,
-    0.5727
+    0.0418,
+    0.6523
    ],
-   "share_of_wall": 0.0,
-   "share_of_storage": 0.0055
+   "share_of_wall": 0.0064,
+   "share_of_storage": 0.0023
   }
  ],
  "department": [
   {
    "group": "Drawings and Prints",
-   "n_sample": 35,
+   "n_sample": 92,
    "n_on_view_sample": 0,
    "est_objects": 185665,
    "est_on_view": 0,
    "share_on_view": 0.0,
    "ci95": [
     0.0,
-    0.0989
+    0.0401
    ],
    "share_of_wall": 0.0,
-   "share_of_storage": 0.4102
+   "share_of_storage": 0.4071
   },
   {
    "group": "European Sculpture and Decorative Arts",
-   "n_sample": 34,
-   "n_on_view_sample": 4,
+   "n_sample": 92,
+   "n_on_view_sample": 8,
    "est_objects": 43978,
-   "est_on_view": 5174,
-   "share_on_view": 0.1176,
+   "est_on_view": 3824,
+   "share_on_view": 0.087,
    "ci95": [
-    0.0078,
-    0.2275
+    0.0291,
+    0.1448
    ],
-   "share_of_wall": 0.1015,
-   "share_of_storage": 0.0857
+   "share_of_wall": 0.0805,
+   "share_of_storage": 0.088
   },
   {
    "group": "Photographs",
-   "n_sample": 34,
+   "n_sample": 92,
    "n_on_view_sample": 0,
    "est_objects": 39620,
    "est_on_view": 0,
    "share_on_view": 0.0,
    "ci95": [
     0.0,
-    0.1015
+    0.0401
    ],
    "share_of_wall": 0.0,
-   "share_of_storage": 0.0875
+   "share_of_storage": 0.0869
   },
   {
    "group": "Asian Art",
-   "n_sample": 35,
-   "n_on_view_sample": 4,
+   "n_sample": 92,
+   "n_on_view_sample": 7,
    "est_objects": 37338,
-   "est_on_view": 4267,
-   "share_on_view": 0.1143,
+   "est_on_view": 2841,
+   "share_on_view": 0.0761,
    "ci95": [
-    0.0074,
-    0.2212
+    0.0217,
+    0.1305
    ],
-   "share_of_wall": 0.0837,
-   "share_of_storage": 0.0731
+   "share_of_wall": 0.0598,
+   "share_of_storage": 0.0756
   },
   {
    "group": "Greek and Roman Art",
-   "n_sample": 34,
-   "n_on_view_sample": 7,
+   "n_sample": 92,
+   "n_on_view_sample": 22,
    "est_objects": 33629,
-   "est_on_view": 6924,
-   "share_on_view": 0.2059,
+   "est_on_view": 8042,
+   "share_on_view": 0.2391,
    "ci95": [
-    0.068,
-    0.3438
+    0.1516,
+    0.3267
    ],
-   "share_of_wall": 0.1359,
-   "share_of_storage": 0.059
+   "share_of_wall": 0.1694,
+   "share_of_storage": 0.0561
   },
   {
    "group": "The Costume Institute",
-   "n_sample": 34,
+   "n_sample": 92,
    "n_on_view_sample": 0,
    "est_objects": 31922,
    "est_on_view": 0,
    "share_on_view": 0.0,
    "ci95": [
     0.0,
-    0.1015
+    0.0401
    ],
    "share_of_wall": 0.0,
-   "share_of_storage": 0.0705
+   "share_of_storage": 0.07
   },
   {
    "group": "Egyptian Art",
-   "n_sample": 34,
-   "n_on_view_sample": 27,
+   "n_sample": 92,
+   "n_on_view_sample": 68,
    "est_objects": 28159,
-   "est_on_view": 22362,
-   "share_on_view": 0.7941,
+   "est_on_view": 20813,
+   "share_on_view": 0.7391,
    "ci95": [
-    0.6562,
-    0.932
+    0.6491,
+    0.8292
    ],
-   "share_of_wall": 0.4388,
-   "share_of_storage": 0.0128
+   "share_of_wall": 0.4383,
+   "share_of_storage": 0.0161
   },
   {
    "group": "American Decorative Arts",
-   "n_sample": 35,
-   "n_on_view_sample": 5,
+   "n_sample": 93,
+   "n_on_view_sample": 14,
    "est_objects": 19141,
-   "est_on_view": 2734,
-   "share_on_view": 0.1429,
+   "est_on_view": 2881,
+   "share_on_view": 0.1505,
    "ci95": [
-    0.0253,
-    0.2604
+    0.0776,
+    0.2234
    ],
-   "share_of_wall": 0.0536,
-   "share_of_storage": 0.0362
+   "share_of_wall": 0.0607,
+   "share_of_storage": 0.0357
   },
   {
    "group": "Islamic Art",
-   "n_sample": 34,
-   "n_on_view_sample": 4,
+   "n_sample": 92,
+   "n_on_view_sample": 8,
    "est_objects": 15756,
-   "est_on_view": 1854,
-   "share_on_view": 0.1176,
+   "est_on_view": 1370,
+   "share_on_view": 0.087,
    "ci95": [
-    0.0078,
-    0.2275
+    0.0292,
+    0.1447
    ],
-   "share_of_wall": 0.0364,
-   "share_of_storage": 0.0307
+   "share_of_wall": 0.0289,
+   "share_of_storage": 0.0315
   },
   {
    "group": "Modern Art",
-   "n_sample": 34,
+   "n_sample": 92,
    "n_on_view_sample": 0,
    "est_objects": 15169,
    "est_on_view": 0,
    "share_on_view": 0.0,
    "ci95": [
     0.0,
-    0.1015
+    0.0401
    ],
    "share_of_wall": 0.0,
-   "share_of_storage": 0.0335
+   "share_of_storage": 0.0333
   },
   {
    "group": "Arms and Armor",
-   "n_sample": 35,
-   "n_on_view_sample": 3,
+   "n_sample": 92,
+   "n_on_view_sample": 7,
    "est_objects": 13780,
-   "est_on_view": 1181,
-   "share_on_view": 0.0857,
+   "est_on_view": 1048,
+   "share_on_view": 0.0761,
    "ci95": [
-    0.0,
-    0.1797
+    0.0218,
+    0.1304
    ],
-   "share_of_wall": 0.0232,
-   "share_of_storage": 0.0278
+   "share_of_wall": 0.0221,
+   "share_of_storage": 0.0279
   },
   {
    "group": "Arts of Africa, Oceania, and the Americas",
-   "n_sample": 35,
-   "n_on_view_sample": 6,
+   "n_sample": 92,
+   "n_on_view_sample": 15,
    "est_objects": 12254,
-   "est_on_view": 2101,
-   "share_on_view": 0.1714,
+   "est_on_view": 1998,
+   "share_on_view": 0.163,
    "ci95": [
-    0.0449,
-    0.2979
+    0.0874,
+    0.2387
    ],
-   "share_of_wall": 0.0412,
-   "share_of_storage": 0.0224
+   "share_of_wall": 0.0421,
+   "share_of_storage": 0.0225
   },
   {
    "group": "Medieval Art",
-   "n_sample": 34,
-   "n_on_view_sample": 3,
+   "n_sample": 92,
+   "n_on_view_sample": 16,
    "est_objects": 7129,
-   "est_on_view": 629,
-   "share_on_view": 0.0882,
+   "est_on_view": 1240,
+   "share_on_view": 0.1739,
    "ci95": [
-    0.0,
-    0.1848
+    0.0965,
+    0.2513
    ],
-   "share_of_wall": 0.0123,
-   "share_of_storage": 0.0144
+   "share_of_wall": 0.0261,
+   "share_of_storage": 0.0129
   },
   {
    "group": "Ancient West Asian Art",
-   "n_sample": 35,
+   "n_sample": 92,
    "n_on_view_sample": 0,
    "est_objects": 6332,
    "est_on_view": 0,
    "share_on_view": 0.0,
    "ci95": [
     0.0,
-    0.0989
+    0.0401
    ],
    "share_of_wall": 0.0,
-   "share_of_storage": 0.014
+   "share_of_storage": 0.0139
   },
   {
    "group": "Musical Instruments",
-   "n_sample": 34,
-   "n_on_view_sample": 5,
+   "n_sample": 92,
+   "n_on_view_sample": 9,
    "est_objects": 5270,
-   "est_on_view": 775,
-   "share_on_view": 0.1471,
+   "est_on_view": 516,
+   "share_on_view": 0.0978,
    "ci95": [
-    0.0266,
-    0.2675
+    0.0373,
+    0.1583
    ],
-   "share_of_wall": 0.0152,
-   "share_of_storage": 0.0099
+   "share_of_wall": 0.0109,
+   "share_of_storage": 0.0104
   },
   {
    "group": "European Paintings",
-   "n_sample": 34,
-   "n_on_view_sample": 18,
+   "n_sample": 92,
+   "n_on_view_sample": 45,
    "est_objects": 2650,
-   "est_on_view": 1403,
-   "share_on_view": 0.5294,
+   "est_on_view": 1296,
+   "share_on_view": 0.4891,
    "ci95": [
-    0.3602,
-    0.6986
+    0.3882,
+    0.59
    ],
-   "share_of_wall": 0.0275,
-   "share_of_storage": 0.0028
+   "share_of_wall": 0.0273,
+   "share_of_storage": 0.003
   },
   {
    "group": "The Robert Lehman Collection",
-   "n_sample": 34,
-   "n_on_view_sample": 9,
+   "n_sample": 92,
+   "n_on_view_sample": 19,
    "est_objects": 2586,
-   "est_on_view": 685,
-   "share_on_view": 0.2647,
+   "est_on_view": 534,
+   "share_on_view": 0.2065,
    "ci95": [
-    0.1152,
-    0.4142
+    0.1248,
+    0.2882
    ],
-   "share_of_wall": 0.0134,
-   "share_of_storage": 0.0042
+   "share_of_wall": 0.0112,
+   "share_of_storage": 0.0045
   },
   {
    "group": "The Cloisters",
-   "n_sample": 35,
-   "n_on_view_sample": 13,
+   "n_sample": 92,
+   "n_on_view_sample": 41,
    "est_objects": 2349,
-   "est_on_view": 872,
-   "share_on_view": 0.3714,
+   "est_on_view": 1047,
+   "share_on_view": 0.4457,
    "ci95": [
-    0.2102,
-    0.5326
+    0.3455,
+    0.5458
    ],
-   "share_of_wall": 0.0171,
-   "share_of_storage": 0.0033
+   "share_of_wall": 0.022,
+   "share_of_storage": 0.0029
   },
   {
    "group": "The Libraries",
-   "n_sample": 34,
-   "n_on_view_sample": 0,
+   "n_sample": 92,
+   "n_on_view_sample": 4,
    "est_objects": 860,
-   "est_on_view": 0,
-   "share_on_view": 0.0,
+   "est_on_view": 37,
+   "share_on_view": 0.0435,
    "ci95": [
-    0.0,
-    0.1015
+    0.0039,
+    0.0831
    ],
-   "share_of_wall": 0.0,
-   "share_of_storage": 0.0019
+   "share_of_wall": 0.0008,
+   "share_of_storage": 0.0018
   }
  ],
  "notes": [
