@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unseen Met</title>
+  <meta name="description" content="A claw machine that pulls artworks out of the Met's storage, plus a look at who gets wall space.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='36' r='22' fill='%23f7b6c8'/%3E%3Cpath d='M10 36h44' stroke='%23fff' stroke-width='4'/%3E%3Crect x='30' y='2' width='4' height='14' fill='%236b5b73'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#wall">Skip to the data</a>
+
+  <header class="hero">
+    <button class="lang" id="langBtn" type="button" aria-pressed="false">中文</button>
+    <p class="eyebrow" data-i18n="eyebrow">a tiny data toy about museum storage</p>
+    <h1>Unseen <span>Met</span></h1>
+    <p class="lede" data-i18n="lede">Most of a museum lives in the basement. Drop the claw to pull out a work that is <strong>not on any gallery wall</strong> right now.</p>
+  </header>
+
+  <main>
+    <section class="arcade" aria-labelledby="clawTitle">
+      <h2 id="clawTitle" class="visually-hidden">Claw machine</h2>
+
+      <div class="machine" id="machine">
+        <div class="marquee" aria-hidden="true">
+          <span class="bulbs"></span>
+          <span class="marquee-text">STORAGE ✦ CLAW</span>
+          <span class="bulbs"></span>
+        </div>
+        <div class="glass" id="glass" aria-hidden="true">
+          <div class="rail"></div>
+          <div class="claw" id="claw">
+            <div class="cable" id="cable"></div>
+            <div class="head" id="head">
+              <div class="hub"></div>
+              <div class="arm left"></div>
+              <div class="arm right"></div>
+              <div class="held" id="held"></div>
+            </div>
+          </div>
+          <div class="pile" id="pile"></div>
+          <div class="chute"><span>PRIZE</span></div>
+          <div class="sparkles" id="sparkles"></div>
+        </div>
+        <div class="panel">
+          <div class="counter" aria-live="polite">
+            <span data-i18n="rescued">rescued from storage</span>
+            <strong id="count">0</strong>
+          </div>
+          <button class="drop" id="dropBtn" type="button" disabled>
+            <span class="drop-label" data-i18n="drop">Drop the claw</span>
+          </button>
+        </div>
+      </div>
+
+      <article class="prize" id="prize" aria-live="polite" hidden>
+        <div class="frame">
+          <img id="prizeImg" alt="" decoding="async">
+        </div>
+        <div class="prize-text">
+          <p class="tag" id="prizeTag"></p>
+          <h3 id="prizeTitle"></h3>
+          <p class="who" id="prizeWho"></p>
+          <p class="meta" id="prizeMeta"></p>
+          <p class="unseen" id="prizeUnseen"></p>
+          <a id="prizeLink" class="link" target="_blank" rel="noopener"><span data-i18n="see">See it on metmuseum.org</span> ↗</a>
+        </div>
+      </article>
+      <p class="hint" id="hint" data-i18n="hint">Loading the basement…</p>
+    </section>
+
+    <section class="wall" id="wall" aria-labelledby="wallTitle">
+      <h2 id="wallTitle"><span data-i18n="wallTitle">Wall vs. Storage</span> <small data-i18n-zh>展厅 vs. 库房</small></h2>
+
+      <div class="headline">
+        <div class="big" id="bigNumber">–</div>
+        <p id="bigText"></p>
+      </div>
+
+      <p class="finding" id="finding"></p>
+
+      <div class="charts">
+        <figure class="chart" id="chartGender"></figure>
+        <figure class="chart" id="chartRegion"></figure>
+        <figure class="chart" id="chartEra"></figure>
+      </div>
+
+      <details class="table-view">
+        <summary data-i18n="table">Show the numbers as a table</summary>
+        <div id="tables"></div>
+      </details>
+
+      <p class="method" id="method"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data: <a href="https://metmuseum.github.io/" target="_blank" rel="noopener">The Met Collection API</a> and <a href="https://github.com/metmuseum/openaccess" target="_blank" rel="noopener">open-access CSV</a> (CC0). A student prototype, not affiliated with The Met.</p>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <script src="js/charts.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>
