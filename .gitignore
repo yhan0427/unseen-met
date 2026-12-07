@@ -1,0 +1,6 @@
+data/raw/
+data/frame/
+__pycache__/
+.DS_Store
+.claude/settings.local.json
+data_fetch.log
