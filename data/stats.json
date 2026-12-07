@@ -1,0 +1,650 @@
+{
+ "snapshot_date": "2026-11-30",
+ "source": "MetObjects.csv, github.com/metmuseum/openaccess (full open-access collection)",
+ "built_on": "2026-12-07",
+ "sample": {
+  "kind": "census",
+  "n_objects": 503480,
+  "frame_size": 503480
+ },
+ "overall": {
+  "n_sample": 503480,
+  "n_on_view_sample": 45209,
+  "est_objects": 503480,
+  "est_on_view": 45209,
+  "share_on_view": 0.0898,
+  "ci95": [
+   0.089,
+   0.0906
+  ]
+ },
+ "public_domain_on_view": 0.1181,
+ "gender": [
+  {
+   "group": "Woman artist",
+   "n_sample": 15681,
+   "n_on_view_sample": 371,
+   "est_objects": 15681,
+   "est_on_view": 371,
+   "share_on_view": 0.0237,
+   "ci95": [
+    0.0214,
+    0.0262
+   ],
+   "share_of_wall": 0.0082,
+   "share_of_storage": 0.0334
+  },
+  {
+   "group": "Named artist (not flagged female)",
+   "n_sample": 288068,
+   "n_on_view_sample": 9758,
+   "est_objects": 288068,
+   "est_on_view": 9758,
+   "share_on_view": 0.0339,
+   "ci95": [
+    0.0332,
+    0.0345
+   ],
+   "share_of_wall": 0.2158,
+   "share_of_storage": 0.6073
+  },
+  {
+   "group": "No named artist",
+   "n_sample": 199731,
+   "n_on_view_sample": 35080,
+   "est_objects": 199731,
+   "est_on_view": 35080,
+   "share_on_view": 0.1756,
+   "ci95": [
+    0.174,
+    0.1773
+   ],
+   "share_of_wall": 0.776,
+   "share_of_storage": 0.3593
+  }
+ ],
+ "gender_named_only": [
+  {
+   "group": "Woman artist",
+   "n_sample": 15681,
+   "n_on_view_sample": 371,
+   "est_objects": 15681,
+   "est_on_view": 371,
+   "share_on_view": 0.0237,
+   "ci95": [
+    0.0214,
+    0.0262
+   ],
+   "share_of_wall": 0.0366,
+   "share_of_storage": 0.0521
+  },
+  {
+   "group": "Named artist (not flagged female)",
+   "n_sample": 288068,
+   "n_on_view_sample": 9758,
+   "est_objects": 288068,
+   "est_on_view": 9758,
+   "share_on_view": 0.0339,
+   "ci95": [
+    0.0332,
+    0.0345
+   ],
+   "share_of_wall": 0.9634,
+   "share_of_storage": 0.9479
+  }
+ ],
+ "region": [
+  {
+   "group": "Europe",
+   "n_sample": 229909,
+   "n_on_view_sample": 15685,
+   "est_objects": 229909,
+   "est_on_view": 15685,
+   "share_on_view": 0.0682,
+   "ci95": [
+    0.0672,
+    0.0693
+   ],
+   "share_of_wall": 0.3469,
+   "share_of_storage": 0.4675
+  },
+  {
+   "group": "North America",
+   "n_sample": 129819,
+   "n_on_view_sample": 3086,
+   "est_objects": 129819,
+   "est_on_view": 3086,
+   "share_on_view": 0.0238,
+   "ci95": [
+    0.023,
+    0.0246
+   ],
+   "share_of_wall": 0.0683,
+   "share_of_storage": 0.2765
+  },
+  {
+   "group": "East Asia",
+   "n_sample": 41263,
+   "n_on_view_sample": 1791,
+   "est_objects": 41263,
+   "est_on_view": 1791,
+   "share_on_view": 0.0434,
+   "ci95": [
+    0.0415,
+    0.0454
+   ],
+   "share_of_wall": 0.0396,
+   "share_of_storage": 0.0861
+  },
+  {
+   "group": "South & Southeast Asia",
+   "n_sample": 9460,
+   "n_on_view_sample": 854,
+   "est_objects": 9460,
+   "est_on_view": 854,
+   "share_on_view": 0.0903,
+   "ci95": [
+    0.0847,
+    0.0962
+   ],
+   "share_of_wall": 0.0189,
+   "share_of_storage": 0.0188
+  },
+  {
+   "group": "West Asia & North Africa",
+   "n_sample": 52565,
+   "n_on_view_sample": 21890,
+   "est_objects": 52565,
+   "est_on_view": 21890,
+   "share_on_view": 0.4164,
+   "ci95": [
+    0.4122,
+    0.4207
+   ],
+   "share_of_wall": 0.4842,
+   "share_of_storage": 0.0669
+  },
+  {
+   "group": "Sub-Saharan Africa",
+   "n_sample": 3720,
+   "n_on_view_sample": 645,
+   "est_objects": 3720,
+   "est_on_view": 645,
+   "share_on_view": 0.1734,
+   "ci95": [
+    0.1616,
+    0.1859
+   ],
+   "share_of_wall": 0.0143,
+   "share_of_storage": 0.0067
+  },
+  {
+   "group": "Latin America & Caribbean",
+   "n_sample": 9595,
+   "n_on_view_sample": 703,
+   "est_objects": 9595,
+   "est_on_view": 703,
+   "share_on_view": 0.0733,
+   "ci95": [
+    0.0682,
+    0.0787
+   ],
+   "share_of_wall": 0.0156,
+   "share_of_storage": 0.0194
+  },
+  {
+   "group": "Oceania",
+   "n_sample": 2099,
+   "n_on_view_sample": 432,
+   "est_objects": 2099,
+   "est_on_view": 432,
+   "share_on_view": 0.2058,
+   "ci95": [
+    0.1891,
+    0.2236
+   ],
+   "share_of_wall": 0.0096,
+   "share_of_storage": 0.0036
+  },
+  {
+   "group": "Unknown",
+   "n_sample": 25050,
+   "n_on_view_sample": 123,
+   "est_objects": 25050,
+   "est_on_view": 123,
+   "share_on_view": 0.0049,
+   "ci95": [
+    0.0041,
+    0.0059
+   ],
+   "share_of_wall": 0.0027,
+   "share_of_storage": 0.0544
+  }
+ ],
+ "era": [
+  {
+   "group": "Before 1 CE",
+   "n_sample": 66740,
+   "n_on_view_sample": 26339,
+   "est_objects": 66740,
+   "est_on_view": 26339,
+   "share_on_view": 0.3947,
+   "ci95": [
+    0.3909,
+    0.3984
+   ],
+   "share_of_wall": 0.5826,
+   "share_of_storage": 0.0882
+  },
+  {
+   "group": "1–999",
+   "n_sample": 21991,
+   "n_on_view_sample": 3155,
+   "est_objects": 21991,
+   "est_on_view": 3155,
+   "share_on_view": 0.1435,
+   "ci95": [
+    0.1389,
+    0.1482
+   ],
+   "share_of_wall": 0.0698,
+   "share_of_storage": 0.0411
+  },
+  {
+   "group": "1000–1499",
+   "n_sample": 18500,
+   "n_on_view_sample": 3119,
+   "est_objects": 18500,
+   "est_on_view": 3119,
+   "share_on_view": 0.1686,
+   "ci95": [
+    0.1633,
+    0.1741
+   ],
+   "share_of_wall": 0.069,
+   "share_of_storage": 0.0336
+  },
+  {
+   "group": "1500s",
+   "n_sample": 30776,
+   "n_on_view_sample": 1676,
+   "est_objects": 30776,
+   "est_on_view": 1676,
+   "share_on_view": 0.0545,
+   "ci95": [
+    0.052,
+    0.057
+   ],
+   "share_of_wall": 0.0371,
+   "share_of_storage": 0.0635
+  },
+  {
+   "group": "1600s",
+   "n_sample": 35713,
+   "n_on_view_sample": 1489,
+   "est_objects": 35713,
+   "est_on_view": 1489,
+   "share_on_view": 0.0417,
+   "ci95": [
+    0.0397,
+    0.0438
+   ],
+   "share_of_wall": 0.0329,
+   "share_of_storage": 0.0747
+  },
+  {
+   "group": "1700s",
+   "n_sample": 65479,
+   "n_on_view_sample": 3688,
+   "est_objects": 65479,
+   "est_on_view": 3688,
+   "share_on_view": 0.0563,
+   "ci95": [
+    0.0546,
+    0.0581
+   ],
+   "share_of_wall": 0.0816,
+   "share_of_storage": 0.1348
+  },
+  {
+   "group": "1800s",
+   "n_sample": 141636,
+   "n_on_view_sample": 3986,
+   "est_objects": 141636,
+   "est_on_view": 3986,
+   "share_on_view": 0.0281,
+   "ci95": [
+    0.0273,
+    0.029
+   ],
+   "share_of_wall": 0.0882,
+   "share_of_storage": 0.3004
+  },
+  {
+   "group": "1900–1949",
+   "n_sample": 78560,
+   "n_on_view_sample": 1090,
+   "est_objects": 78560,
+   "est_on_view": 1090,
+   "share_on_view": 0.0139,
+   "ci95": [
+    0.0131,
+    0.0147
+   ],
+   "share_of_wall": 0.0241,
+   "share_of_storage": 0.169
+  },
+  {
+   "group": "1950–today",
+   "n_sample": 43161,
+   "n_on_view_sample": 654,
+   "est_objects": 43161,
+   "est_on_view": 654,
+   "share_on_view": 0.0152,
+   "ci95": [
+    0.014,
+    0.0163
+   ],
+   "share_of_wall": 0.0145,
+   "share_of_storage": 0.0928
+  },
+  {
+   "group": "Unknown",
+   "n_sample": 924,
+   "n_on_view_sample": 13,
+   "est_objects": 924,
+   "est_on_view": 13,
+   "share_on_view": 0.0141,
+   "ci95": [
+    0.0082,
+    0.0239
+   ],
+   "share_of_wall": 0.0003,
+   "share_of_storage": 0.002
+  }
+ ],
+ "department": [
+  {
+   "group": "Drawings and Prints",
+   "n_sample": 185624,
+   "n_on_view_sample": 92,
+   "est_objects": 185624,
+   "est_on_view": 92,
+   "share_on_view": 0.0005,
+   "ci95": [
+    0.0004,
+    0.0006
+   ],
+   "share_of_wall": 0.002,
+   "share_of_storage": 0.4049
+  },
+  {
+   "group": "European Sculpture and Decorative Arts",
+   "n_sample": 43978,
+   "n_on_view_sample": 3767,
+   "est_objects": 43978,
+   "est_on_view": 3767,
+   "share_on_view": 0.0857,
+   "ci95": [
+    0.0831,
+    0.0883
+   ],
+   "share_of_wall": 0.0833,
+   "share_of_storage": 0.0877
+  },
+  {
+   "group": "Photographs",
+   "n_sample": 39591,
+   "n_on_view_sample": 109,
+   "est_objects": 39591,
+   "est_on_view": 109,
+   "share_on_view": 0.0028,
+   "ci95": [
+    0.0023,
+    0.0033
+   ],
+   "share_of_wall": 0.0024,
+   "share_of_storage": 0.0862
+  },
+  {
+   "group": "Asian Art",
+   "n_sample": 37329,
+   "n_on_view_sample": 1880,
+   "est_objects": 37329,
+   "est_on_view": 1880,
+   "share_on_view": 0.0504,
+   "ci95": [
+    0.0482,
+    0.0526
+   ],
+   "share_of_wall": 0.0416,
+   "share_of_storage": 0.0774
+  },
+  {
+   "group": "Greek and Roman Art",
+   "n_sample": 33629,
+   "n_on_view_sample": 6736,
+   "est_objects": 33629,
+   "est_on_view": 6736,
+   "share_on_view": 0.2003,
+   "ci95": [
+    0.1961,
+    0.2046
+   ],
+   "share_of_wall": 0.149,
+   "share_of_storage": 0.0587
+  },
+  {
+   "group": "Costume Institute",
+   "n_sample": 31911,
+   "n_on_view_sample": 194,
+   "est_objects": 31911,
+   "est_on_view": 194,
+   "share_on_view": 0.0061,
+   "ci95": [
+    0.0053,
+    0.007
+   ],
+   "share_of_wall": 0.0043,
+   "share_of_storage": 0.0692
+  },
+  {
+   "group": "Egyptian Art",
+   "n_sample": 28159,
+   "n_on_view_sample": 20636,
+   "est_objects": 28159,
+   "est_on_view": 20636,
+   "share_on_view": 0.7328,
+   "ci95": [
+    0.7276,
+    0.738
+   ],
+   "share_of_wall": 0.4565,
+   "share_of_storage": 0.0164
+  },
+  {
+   "group": "The American Wing",
+   "n_sample": 19130,
+   "n_on_view_sample": 2890,
+   "est_objects": 19130,
+   "est_on_view": 2890,
+   "share_on_view": 0.1511,
+   "ci95": [
+    0.1461,
+    0.1562
+   ],
+   "share_of_wall": 0.0639,
+   "share_of_storage": 0.0354
+  },
+  {
+   "group": "Islamic Art",
+   "n_sample": 15756,
+   "n_on_view_sample": 1086,
+   "est_objects": 15756,
+   "est_on_view": 1086,
+   "share_on_view": 0.0689,
+   "ci95": [
+    0.0651,
+    0.073
+   ],
+   "share_of_wall": 0.024,
+   "share_of_storage": 0.032
+  },
+  {
+   "group": "Modern and Contemporary Art",
+   "n_sample": 15164,
+   "n_on_view_sample": 314,
+   "est_objects": 15164,
+   "est_on_view": 314,
+   "share_on_view": 0.0207,
+   "ci95": [
+    0.0186,
+    0.0231
+   ],
+   "share_of_wall": 0.0069,
+   "share_of_storage": 0.0324
+  },
+  {
+   "group": "Arms and Armor",
+   "n_sample": 13779,
+   "n_on_view_sample": 1158,
+   "est_objects": 13779,
+   "est_on_view": 1158,
+   "share_on_view": 0.084,
+   "ci95": [
+    0.0795,
+    0.0888
+   ],
+   "share_of_wall": 0.0256,
+   "share_of_storage": 0.0275
+  },
+  {
+   "group": "Arts of Africa, Oceania, and the Americas",
+   "n_sample": 12254,
+   "n_on_view_sample": 1649,
+   "est_objects": 12254,
+   "est_on_view": 1649,
+   "share_on_view": 0.1346,
+   "ci95": [
+    0.1286,
+    0.1407
+   ],
+   "share_of_wall": 0.0365,
+   "share_of_storage": 0.0231
+  },
+  {
+   "group": "Medieval Art",
+   "n_sample": 7129,
+   "n_on_view_sample": 1181,
+   "est_objects": 7129,
+   "est_on_view": 1181,
+   "share_on_view": 0.1657,
+   "ci95": [
+    0.1572,
+    0.1745
+   ],
+   "share_of_wall": 0.0261,
+   "share_of_storage": 0.013
+  },
+  {
+   "group": "Ancient West Asian Art",
+   "n_sample": 6332,
+   "n_on_view_sample": 23,
+   "est_objects": 6332,
+   "est_on_view": 23,
+   "share_on_view": 0.0036,
+   "ci95": [
+    0.0024,
+    0.0054
+   ],
+   "share_of_wall": 0.0005,
+   "share_of_storage": 0.0138
+  },
+  {
+   "group": "Musical Instruments",
+   "n_sample": 5270,
+   "n_on_view_sample": 581,
+   "est_objects": 5270,
+   "est_on_view": 581,
+   "share_on_view": 0.1102,
+   "ci95": [
+    0.1021,
+    0.119
+   ],
+   "share_of_wall": 0.0129,
+   "share_of_storage": 0.0102
+  },
+  {
+   "group": "European Paintings",
+   "n_sample": 2650,
+   "n_on_view_sample": 1139,
+   "est_objects": 2650,
+   "est_on_view": 1139,
+   "share_on_view": 0.4298,
+   "ci95": [
+    0.4111,
+    0.4487
+   ],
+   "share_of_wall": 0.0252,
+   "share_of_storage": 0.0033
+  },
+  {
+   "group": "Robert Lehman Collection",
+   "n_sample": 2586,
+   "n_on_view_sample": 593,
+   "est_objects": 2586,
+   "est_on_view": 593,
+   "share_on_view": 0.2293,
+   "ci95": [
+    0.2135,
+    0.2459
+   ],
+   "share_of_wall": 0.0131,
+   "share_of_storage": 0.0043
+  },
+  {
+   "group": "The Cloisters",
+   "n_sample": 2349,
+   "n_on_view_sample": 1153,
+   "est_objects": 2349,
+   "est_on_view": 1153,
+   "share_on_view": 0.4908,
+   "ci95": [
+    0.4707,
+    0.5111
+   ],
+   "share_of_wall": 0.0255,
+   "share_of_storage": 0.0026
+  },
+  {
+   "group": "The Libraries",
+   "n_sample": 860,
+   "n_on_view_sample": 28,
+   "est_objects": 860,
+   "est_on_view": 28,
+   "share_on_view": 0.0326,
+   "ci95": [
+    0.0226,
+    0.0467
+   ],
+   "share_of_wall": 0.0006,
+   "share_of_storage": 0.0018
+  }
+ ],
+ "notes": [
+  "on view = 'Gallery Number' non-empty in the open-access CSV (commit of snapshot_date)",
+  "census of every object in the open-access CSV; ci95 is a Wilson interval on each share",
+  "the Met only flags 'Female'; 'Named artist (not flagged female)' includes men and unflagged women",
+  "region is a coarse keyword mapping of nationality/culture/country with a department fallback"
+ ],
+ "women_named": {
+  "share_of_named_on_wall": 0.0366,
+  "share_of_named_in_storage": 0.0521,
+  "dept_adjusted": {
+   "observed_on_view": 371,
+   "expected_on_view_at_others_rate": 360.4,
+   "ratio": 1.029,
+   "note": "observed / expected < 1 means women's works are shown less often than other named artists' works in the same departments"
+  }
+ }
+}
